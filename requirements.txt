@@ -1,0 +1,4 @@
+pulp[cbc]==4.4.0
+pillow==13.0.0
+pytest==9.2.0
+cbcbox==2.929

@@ -1,0 +1,130 @@
+{
+  "plan": {
+    "DEMO-01": {
+      "bay": "Bay W",
+      "start": 11,
+      "finish": 69
+    },
+    "DEMO-02": {
+      "bay": "Bay 4",
+      "start": 12,
+      "finish": 41
+    },
+    "DEMO-03": {
+      "bay": "Bay 5",
+      "start": 45,
+      "finish": 91
+    },
+    "DEMO-04": {
+      "bay": "Bay 1",
+      "start": 43,
+      "finish": 89
+    },
+    "DEMO-05": {
+      "bay": "Bay 5",
+      "start": 16,
+      "finish": 45
+    },
+    "DEMO-06": {
+      "bay": "Bay 3",
+      "start": 24,
+      "finish": 53
+    },
+    "DEMO-07": {
+      "bay": "Bay 1",
+      "start": 26,
+      "finish": 43
+    },
+    "DEMO-08": {
+      "bay": "Bay 2",
+      "start": 30,
+      "finish": 47
+    },
+    "DEMO-09": {
+      "bay": "Bay 3",
+      "start": 53,
+      "finish": 70
+    },
+    "DEMO-10": {
+      "bay": "Bay 4",
+      "start": 41,
+      "finish": 50
+    },
+    "DEMO-11": {
+      "bay": "Bay 2",
+      "start": 47,
+      "finish": 76
+    },
+    "DEMO-12": {
+      "bay": "Bay 3",
+      "start": 70,
+      "finish": 116
+    },
+    "DEMO-13": {
+      "bay": "Bay 4",
+      "start": 52,
+      "finish": 81
+    },
+    "DEMO-14": {
+      "bay": "Bay W",
+      "start": 69,
+      "finish": 127
+    },
+    "DEMO-15": {
+      "bay": "Bay 2",
+      "start": 76,
+      "finish": 105
+    },
+    "DEMO-16": {
+      "bay": "Bay 5",
+      "start": 91,
+      "finish": 100
+    },
+    "DEMO-17": {
+      "bay": "Bay W",
+      "start": 127,
+      "finish": 142
+    },
+    "DEMO-18": {
+      "bay": "Bay 1",
+      "start": 95,
+      "finish": 141
+    },
+    "DEMO-19": {
+      "bay": "Bay W",
+      "start": 237,
+      "finish": 261
+    },
+    "DEMO-20": {
+      "bay": "Bay W",
+      "start": 142,
+      "finish": 179
+    },
+    "DEMO-21": {
+      "bay": "Bay 2",
+      "start": 127,
+      "finish": 144
+    },
+    "DEMO-22": {
+      "bay": "Bay 4",
+      "start": 136,
+      "finish": 182
+    },
+    "DEMO-23": {
+      "bay": "Bay W",
+      "start": 179,
+      "finish": 237
+    },
+    "DEMO-24": {
+      "bay": "Bay 3",
+      "start": 140,
+      "finish": 149
+    }
+  },
+  "proven_optimal": false,
+  "outcome": "stopped on the time limit; best plan found, not proven optimal",
+  "seconds": 60.1,
+  "time_limit": 60,
+  "finish_day": 261,
+  "lower_bound": 261
+}

@@ -1,0 +1,198 @@
+{
+  "note": "MADE-UP DATA for demonstration only.",
+  "seed": 7,
+  "aircraft": [
+    {
+      "id": "DEMO-01",
+      "body": "wide",
+      "job": "OVERHAUL",
+      "arrival": 11,
+      "duration": 58,
+      "crew": 34
+    },
+    {
+      "id": "DEMO-02",
+      "body": "narrow",
+      "job": "STRUCTURE",
+      "arrival": 12,
+      "duration": 29,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-03",
+      "body": "narrow",
+      "job": "OVERHAUL",
+      "arrival": 15,
+      "duration": 46,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-04",
+      "body": "narrow",
+      "job": "OVERHAUL",
+      "arrival": 15,
+      "duration": 46,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-05",
+      "body": "narrow",
+      "job": "STRUCTURE",
+      "arrival": 16,
+      "duration": 29,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-06",
+      "body": "narrow",
+      "job": "STRUCTURE",
+      "arrival": 24,
+      "duration": 29,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-07",
+      "body": "narrow",
+      "job": "CABIN",
+      "arrival": 26,
+      "duration": 17,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-08",
+      "body": "narrow",
+      "job": "CABIN",
+      "arrival": 30,
+      "duration": 17,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-09",
+      "body": "narrow",
+      "job": "CABIN",
+      "arrival": 34,
+      "duration": 17,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-10",
+      "body": "narrow",
+      "job": "LINE",
+      "arrival": 36,
+      "duration": 9,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-11",
+      "body": "narrow",
+      "job": "STRUCTURE",
+      "arrival": 46,
+      "duration": 29,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-12",
+      "body": "narrow",
+      "job": "OVERHAUL",
+      "arrival": 48,
+      "duration": 46,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-13",
+      "body": "narrow",
+      "job": "STRUCTURE",
+      "arrival": 52,
+      "duration": 29,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-14",
+      "body": "wide",
+      "job": "OVERHAUL",
+      "arrival": 56,
+      "duration": 58,
+      "crew": 34
+    },
+    {
+      "id": "DEMO-15",
+      "body": "narrow",
+      "job": "STRUCTURE",
+      "arrival": 57,
+      "duration": 29,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-16",
+      "body": "narrow",
+      "job": "LINE",
+      "arrival": 74,
+      "duration": 9,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-17",
+      "body": "wide",
+      "job": "LINE",
+      "arrival": 78,
+      "duration": 15,
+      "crew": 34
+    },
+    {
+      "id": "DEMO-18",
+      "body": "narrow",
+      "job": "OVERHAUL",
+      "arrival": 95,
+      "duration": 46,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-19",
+      "body": "wide",
+      "job": "CABIN",
+      "arrival": 101,
+      "duration": 24,
+      "crew": 34
+    },
+    {
+      "id": "DEMO-20",
+      "body": "wide",
+      "job": "STRUCTURE",
+      "arrival": 107,
+      "duration": 37,
+      "crew": 34
+    },
+    {
+      "id": "DEMO-21",
+      "body": "narrow",
+      "job": "CABIN",
+      "arrival": 127,
+      "duration": 17,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-22",
+      "body": "narrow",
+      "job": "OVERHAUL",
+      "arrival": 136,
+      "duration": 46,
+      "crew": 18
+    },
+    {
+      "id": "DEMO-23",
+      "body": "wide",
+      "job": "OVERHAUL",
+      "arrival": 138,
+      "duration": 58,
+      "crew": 34
+    },
+    {
+      "id": "DEMO-24",
+      "body": "narrow",
+      "job": "LINE",
+      "arrival": 140,
+      "duration": 9,
+      "crew": 18
+    }
+  ]
+}

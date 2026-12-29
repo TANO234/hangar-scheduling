@@ -1,0 +1,17 @@
+# Spreadsheets and CSV
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.ods
+*.csv
+
+# Local settings and notes
+.env
+CLAUDE.md
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
