@@ -2,8 +2,6 @@
 
 Based on a University of Southampton team project with CORMSIS, presented to a Boeing engineer, where our team finished Runner-Up. I led the modelling. This version is a rebuild with made-up data and contains no Boeing data. It is not endorsed by Boeing.
 
-Team: [ADD NAMES]
-
 ## The problem
 
 A maintenance hangar has a few bays and a limited pool of workers. Each aircraft arrives on a certain day, needs a job of a certain size, and takes up one bay until the job is done. Only one bay here fits a wide aircraft. The aim is to finish all the work as early as possible.
